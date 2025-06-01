@@ -1,6 +1,6 @@
 ---
-title: Welcome to Quartz
+title: Dear Internet Stranger
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Welcome to our private wiki called "ÜBER", maintaining the secret knowledge of offensive IT security.  
+This is non-restricted terrain. Enjoy your visit!
